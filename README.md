@@ -582,5 +582,3 @@ Pull requests welcome for:
 - Removing the unused `styles.css` from v1 or wiring it in.
 - Merging v1's regex-fallback extraction into a shared module if you fork
   the versions apart further.
-
-Please test against a live Saved page before opening a PR.
